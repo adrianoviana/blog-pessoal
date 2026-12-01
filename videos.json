@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "AIjOKrjVQe4",
+      "title": "App feito com IA é seguro? Tentei invadir 6 deles",
+      "published": "2026-11-30"
+    },
+    {
       "id": "9nAGeLXeFjg",
       "title": "Claude Code: testei Superpowers e as Skills do Matt Pococ",
       "published": "2026-11-25"
@@ -50,11 +55,6 @@
       "id": "2DsmUIrO6W8",
       "title": "GPT-6.1 Sol vs Astra: qual vale mais a pena?",
       "published": "2026-10-29"
-    },
-    {
-      "id": "CZFTzjgHq7E",
-      "title": "Claude Code: dá para aprender enquanto a IA programa?",
-      "published": "2026-10-26"
     }
   ]
 }
