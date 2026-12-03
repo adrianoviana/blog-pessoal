@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "FalrS8Q-cD4",
+      "title": "Gemini Notebook: crie um simulador com seus PDFs",
+      "published": "2026-12-02"
+    },
+    {
       "id": "AIjOKrjVQe4",
       "title": "App feito com IA é seguro? Tentei invadir 6 deles",
       "published": "2026-11-30"
@@ -50,11 +55,6 @@
       "id": "cCgpFQYytUQ",
       "title": "Claude Code: como eu edito meus vídeos com IA",
       "published": "2026-11-04"
-    },
-    {
-      "id": "2DsmUIrO6W8",
-      "title": "GPT-6.1 Sol vs Astra: qual vale mais a pena?",
-      "published": "2026-10-29"
     }
   ]
 }
