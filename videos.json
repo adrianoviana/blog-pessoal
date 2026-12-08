@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "U6el7YwHfp8",
+      "title": "Claude Code /ship: escondi 5 bugs no PR. Ele achou?",
+      "published": "2026-12-07"
+    },
+    {
       "id": "eNq8LfOZnxw",
       "title": "GPT-6.2 Sol vs Astra: quando vale pagar mais?",
       "published": "2026-12-04"
@@ -55,11 +60,6 @@
       "id": "Pu2i_yJa6iE",
       "title": "Codex: automatize tarefas nos PDFs sem saber programar",
       "published": "2026-11-06"
-    },
-    {
-      "id": "cCgpFQYytUQ",
-      "title": "Claude Code: como eu edito meus vídeos com IA",
-      "published": "2026-11-04"
     }
   ]
 }
