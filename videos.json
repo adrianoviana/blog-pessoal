@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "Ml0948nmwgs",
+      "title": "OpenCode vs Claude Code: o que muda ao usar de graça",
+      "published": "2026-12-11"
+    },
+    {
       "id": "8toORD74xM8",
       "title": "Gemini 4 Neon vs Opus 5.5: testei os dois codando o mesmo app",
       "published": "2026-12-09"
@@ -55,11 +60,6 @@
       "id": "wRHSqmLTB0k",
       "title": "Manus 2.0: como o material de estudo virou um jogo 3D",
       "published": "2026-11-11"
-    },
-    {
-      "id": "7mPS9eFCSJY",
-      "title": "Sonnet 5.5 vs Opus 5.5: quando vale usar o mais caro?",
-      "published": "2026-11-09"
     }
   ]
 }
