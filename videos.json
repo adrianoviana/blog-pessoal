@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "DTvE4oZkcyM",
+      "title": "Claude Code agents: como juntar o trabalho de dois agentes",
+      "published": "2026-12-14"
+    },
+    {
       "id": "Ml0948nmwgs",
       "title": "OpenCode vs Claude Code: o que muda ao usar de graça",
       "published": "2026-12-11"
@@ -55,11 +60,6 @@
       "id": "ZgSheyL0PeU",
       "title": "Claude Fable 5.2 criou uma cidade jogável em 12 minutos",
       "published": "2026-11-16"
-    },
-    {
-      "id": "wRHSqmLTB0k",
-      "title": "Manus 2.0: como o material de estudo virou um jogo 3D",
-      "published": "2026-11-11"
     }
   ]
 }
