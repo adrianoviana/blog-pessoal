@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "dko6MBJ_vl4",
+      "title": "GPT-6.3 Astra no modo persistente: vale a cota que gasta?",
+      "published": "2026-12-16"
+    },
+    {
       "id": "DTvE4oZkcyM",
       "title": "Claude Code agents: como juntar o trabalho de dois agentes",
       "published": "2026-12-14"
@@ -55,11 +60,6 @@
       "id": "81hS2F1Hw0s",
       "title": "Claude Fable 5.2 vs Opus 5.5: o ganho vale o gasto?",
       "published": "2026-11-18"
-    },
-    {
-      "id": "ZgSheyL0PeU",
-      "title": "Claude Fable 5.2 criou uma cidade jogável em 12 minutos",
-      "published": "2026-11-16"
     }
   ]
 }
