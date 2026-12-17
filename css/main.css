@@ -330,6 +330,8 @@ section { padding: var(--sp-6) 0; }
 
 .signup-title { font-weight: 700; margin-bottom: 0.25rem; }
 .signup-note { margin: var(--sp-1) 0 0; font-size: var(--fs-xs); }
+.signup-youtube .btn-row { margin-top: var(--sp-2); }
+.hero-ctas + .signup-note { margin-top: var(--sp-2); }
 
 .newsletter-form-wrapper {
   width: 100%;
@@ -741,7 +743,7 @@ section { padding: var(--sp-6) 0; }
 
 .social-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--sp-2);
 }
 
@@ -808,6 +810,14 @@ section { padding: var(--sp-6) 0; }
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--sp-5);
   align-items: center;
+}
+
+.final-cta-actions {
+  display: grid;
+  gap: var(--sp-2);
+  width: 100%;
+  max-width: 360px;
+  justify-self: end;
 }
 
 .final-cta h2 { margin-bottom: var(--sp-2); }
@@ -1043,13 +1053,13 @@ section { padding: var(--sp-6) 0; }
 
 @media (max-width: 960px) {
   .nav-menu { gap: var(--sp-2); }
-  .hero-grid, .landing-grid { grid-template-columns: 1fr; gap: var(--sp-4); }
+  .hero-grid, .landing-grid { grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); }
   .landing-grid .sticky-col { position: static; }
   .social-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .social-card.is-primary { grid-column: 1 / -1; }
   .video-card.is-featured { grid-template-columns: 1fr; gap: var(--sp-2); }
   .videos-root .videos-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .final-cta { grid-template-columns: 1fr; gap: var(--sp-3); padding: var(--sp-4); }
+  .final-cta-actions { justify-self: start; }
 }
 
 @media (max-width: 860px) {
@@ -1092,7 +1102,6 @@ section { padding: var(--sp-6) 0; }
   .brand-card { padding: var(--sp-3); }
   .final-cta { padding: var(--sp-3); }
   .social-grid { grid-template-columns: 1fr; }
-  .social-card.is-primary { grid-column: auto; }
   .steps li { grid-template-columns: 1fr; gap: 0; }
   .beehiiv-embed { height: 240px; }
   .sticky-cta { display: flex; }
