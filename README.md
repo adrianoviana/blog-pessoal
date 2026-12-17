@@ -101,7 +101,7 @@ blog-pessoal/
 ├── assets/
 │   └── images/        # Imagens dos posts
 ├── js/
-│   └── site.js        # Prova social + trilha + vídeos + menu
+│   └── site.js        # Prova social + vídeos + menu
 ├── scripts/
 │   └── update-videos.js # Atualiza videos.json pelo feed do YouTube
 ├── videos.json        # Vídeos da home (gerado pelo workflow)
@@ -145,13 +145,7 @@ git push origin master
 - **Prism.js**: Syntax highlighting
 - **GitHub Pages**: Hospedagem estática
 
-## Trilha (home)
+## Campos opcionais do frontmatter
 
-- `level` (1–4): posição na trilha da home
-  - 1: A base
-  - 2: Uma tarefa real do começo ao fim
-  - 3: Onde isso quebra
-  - 4: Para quem quer ir além
-- `order`: ordem dentro do nível
-- `minutes`: tempo de leitura/vídeo (soma por nível na home)
-- `video`: ID do YouTube, se o post for um vídeo (exibe player no post e marca como "vídeo" na trilha)
+- `minutes`: tempo de leitura/vídeo
+- `video`: ID do YouTube, se o post for um vídeo (exibe player no post)

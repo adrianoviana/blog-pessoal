@@ -3,7 +3,7 @@
 Páginas de destino do CTA "Comente PALAVRA" dos Reels e carrosséis do @adrianov.ai (formato `curto-ig` do repositório [conteudo](https://github.com/adrianoviana/conteudo/tree/main/workflows/curto-ig)).
 
 - `guias/<slug>.md` vira `guia/<slug>.html`, publicado em `https://www.adrianoviana.com.br/guia/<slug>.html`.
-- Os guias não entram em `posts.json` nem na trilha da home: só são achados pelo link da DM, do comentário fixado ou da bio.
+- Os guias não entram em `posts.json`: só são achados pelo link da DM, do comentário fixado ou da bio.
 - Arquivos que começam com `_` (como o [modelo](_modelo.md)) e este README não são publicados.
 
 ## Novo guia

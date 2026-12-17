@@ -20,148 +20,9 @@ const VIDEOS_FALLBACK = [
 
 const fmt = n => n.toLocaleString('pt-BR');
 
-// Trilha para quem está iniciando: curadoria da newsletter e dos vídeos,
-// do mais básico ao mais avançado. Ordem pensada para iniciantes:
-// mentalidade -> primeira tarefa sem alucinar -> prompts que prestam -> automação.
-const TRAIL = [
-  {
-    id: 1,
-    name: 'Comece pelo jeito certo',
-    blurb: 'Antes da ferramenta: como estudar sem travar e escolher sem hype.',
-    items: [
-      {
-        title: 'Claude Code: dá para aprender enquanto a IA programa?',
-        url: 'https://www.youtube.com/watch?v=CZFTzjgHq7E',
-        kind: 'vídeo',
-        minutes: 11
-      },
-      {
-        title: 'Como usar IA de verdade no trabalho (e por que não é sobre qual ferramenta escolher)',
-        url: 'https://adriano-newsletter.beehiiv.com/p/como-usar-ia-de-verdade-no-trabalho-e-por-que-n-o-sobre-qual-ferramenta-escolher',
-        kind: 'artigo · vídeo',
-        minutes: 6
-      },
-      {
-        title: 'Você não precisa de mais um review de ferramenta de IA',
-        url: 'https://adriano-newsletter.beehiiv.com/p/voc-n-o-precisa-de-mais-um-review-de-ferramenta-de-ia',
-        kind: 'artigo',
-        minutes: 6
-      },
-      {
-        title: 'Minha esposa criou um app em 20 minutos sem saber programar',
-        url: 'https://adriano-newsletter.beehiiv.com/p/minha-esposa-criou-um-app-em-20-minutos-sem-saber-programar-a-instru-o-que-ela-deu',
-        kind: 'artigo · vídeo',
-        minutes: 9
-      }
-    ]
-  },
-  {
-    id: 2,
-    name: 'Sua primeira tarefa real, sem invenção',
-    blurb: 'Teste uma entrega na prática e use seus documentos como fonte.',
-    items: [
-      {
-        title: 'Opus 5.5 vs GPT-6 Astra: pedi o mesmo jogo pros dois',
-        url: 'https://www.youtube.com/watch?v=wgaPp3o5yuk',
-        kind: 'vídeo',
-        minutes: 9
-      },
-      {
-        title: 'Tutorial Completo: Gemini Notebook — Fontes, Chat e Studio',
-        url: 'https://adriano-newsletter.beehiiv.com/p/tutorial-completo-gemini-notebook-ex-notebooklm-fontes-chat-e-studio',
-        kind: 'artigo · vídeo',
-        minutes: 4
-      },
-      {
-        title: 'O método que combina duas IAs pra nunca mais construir em cima de invenção',
-        url: 'https://adriano-newsletter.beehiiv.com/p/o-m-todo-que-combina-duas-ias-pra-nunca-mais-construir-em-cima-de-inven-o',
-        kind: 'artigo · vídeo',
-        minutes: 2
-      },
-      {
-        title: 'Sua ata vira nota morta em duas semanas',
-        url: 'https://adriano-newsletter.beehiiv.com/p/sua-ata-vira-nota-morta-em-duas-semanas',
-        kind: 'artigo · vídeo',
-        minutes: 6
-      }
-    ]
-  },
-  {
-    id: 3,
-    name: 'Onde isso quebra',
-    blurb: 'Por que o prompt gigante piora e como corrigir a causa.',
-    items: [
-      {
-        title: 'Claude Opus 5.5: o jeito de pedir que destrava o modelo',
-        url: 'https://www.youtube.com/watch?v=2Kxx83lZ2w4',
-        kind: 'vídeo',
-        minutes: 9
-      },
-      {
-        title: 'Delete seus prompts: sua IA pode estar melhor sem 80% das regras',
-        url: 'https://adriano-newsletter.beehiiv.com/p/delete-seus-prompts-sua-ia-pode-estar-melhor-sem-80-das-regras',
-        kind: 'artigo · vídeo',
-        minutes: 4
-      },
-      {
-        title: 'Os 5 prompts que cortaram metade do meu retrabalho',
-        url: 'https://adriano-newsletter.beehiiv.com/p/os-5-prompts-que-cortaram-metade-do-meu-retrabalho-no-claude-code',
-        kind: 'artigo · vídeo',
-        minutes: 6
-      },
-      {
-        title: 'Escreva menos, anexe mais',
-        url: 'https://adriano-newsletter.beehiiv.com/p/escreva-menos-anexe-mais',
-        kind: 'artigo · vídeo',
-        minutes: 7
-      }
-    ]
-  },
-  {
-    id: 4,
-    name: 'Para quem quer ir além',
-    blurb: 'Compare modelos, refine suas escolhas e automatize sua rotina.',
-    items: [
-      {
-        title: 'GPT-6.1 Sol vs Astra: qual vale mais a pena?',
-        url: 'https://www.youtube.com/watch?v=2DsmUIrO6W8',
-        kind: 'vídeo',
-        minutes: 9
-      },
-      {
-        title: 'Tutorial Completo: como usar o Claude Cowork do jeito certo em 6 passos',
-        url: 'https://adriano-newsletter.beehiiv.com/p/tutorial-completo-como-usar-o-claude-cowork-do-jeito-certo-em-6-passos',
-        kind: 'artigo · vídeo',
-        minutes: 5
-      },
-      {
-        title: '10 horas por semana de volta',
-        url: 'https://adriano-newsletter.beehiiv.com/p/5-tarefas-que-eu-parei-de-fazer-na-m-o',
-        kind: 'artigo · vídeo',
-        minutes: 8
-      },
-      {
-        title: 'O script que orquestra até 1.000 agentes sozinho',
-        url: 'https://adriano-newsletter.beehiiv.com/p/o-script-que-orquestra-at-1-000-agentes-sozinho',
-        kind: 'artigo',
-        minutes: 4
-      },
-      {
-        title: 'Seu agente começa rápido e termina lento',
-        url: 'https://adriano-newsletter.beehiiv.com/p/seu-agente-come-a-r-pido-e-termina-lento',
-        kind: 'artigo · vídeo',
-        minutes: 8
-      }
-    ]
-  }
-];
-
-const trailItems = TRAIL.reduce((s, l) => s + l.items.length, 0);
-
 function fillCounts() {
   document.querySelectorAll('[data-count="newsletter"]').forEach(el => el.textContent = SITE.newsletterSubscribers);
   document.querySelectorAll('[data-count="youtube"]').forEach(el => el.textContent = SITE.youtubeSubscribers);
-  document.querySelectorAll('[data-count="trilha"]').forEach(el => el.textContent = trailItems);
   document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 }
 
@@ -188,33 +49,6 @@ function ensureEmpresasLinks() {
     a.textContent = 'Empresas';
     box.insertBefore(a, ref);
   });
-}
-
-function renderTrilha() {
-  const root = document.querySelector('#trilha-root');
-  if (!root) return;
-
-  root.innerHTML = `<div class="trilha-grid">${TRAIL.map(level => {
-    const total = level.items.reduce((s, p) => s + (p.minutes || 0), 0);
-    return `
-      <div class="trilha-level">
-        <div class="trilha-level-head">
-          <span class="mono level-num">Nível ${level.id}</span>
-          ${level.id === 1 ? '<span class="start-here">Comece aqui</span>' : ''}
-          <span class="mono">${level.items.length} conteúdos · ${total} min</span>
-        </div>
-        <h3>${level.name}</h3>
-        <p class="level-blurb">${level.blurb}</p>
-        <ol class="trilha-list">
-          ${level.items.map((p, i) => `
-            <li class="trilha-item">
-              <span class="mono">${String(i + 1).padStart(2, '0')}</span>
-              <a href="${p.url}" target="_blank" rel="noopener noreferrer" data-track="trilha_click">${p.title}</a>
-              <span class="kind">${p.kind} · ${p.minutes} min</span>
-            </li>`).join('')}
-        </ol>
-      </div>`;
-  }).join('')}</div>`;
 }
 
 // Vídeos com "facade": só a miniatura carrega; o player do YouTube
@@ -389,7 +223,6 @@ function initStickyCta() {
 document.addEventListener('DOMContentLoaded', () => {
   fillCounts();
   ensureEmpresasLinks();
-  renderTrilha();
   renderVideos();
   renderIcons();
   initMenu();
