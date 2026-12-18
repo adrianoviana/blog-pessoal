@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "B_dpQwUiwK0",
+      "title": "Claude Projects threads: vale trocar a conversa única?",
+      "published": "2026-12-18"
+    },
+    {
       "id": "t6B6LmfyDM4",
       "title": "Skills no Gemini: elas substituem os Gems?",
       "published": "2026-12-17"
@@ -55,11 +60,6 @@
       "id": "us0iGqBeSFo",
       "title": "Claude Code: vale a pena chamar um segundo agente?",
       "published": "2026-11-23"
-    },
-    {
-      "id": "68pz6kqBeIw",
-      "title": "Claude Code: pedi “melhore” 20 vezes no mesmo site",
-      "published": "2026-11-20"
     }
   ]
 }
