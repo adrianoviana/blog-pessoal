@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "OUVApLLh_VA",
+      "title": "ChatGPT Dots no Plus: testei com tarefas reais",
+      "published": "2026-12-20"
+    },
+    {
       "id": "B_dpQwUiwK0",
       "title": "Claude Projects threads: vale trocar a conversa única?",
       "published": "2026-12-18"
@@ -55,11 +60,6 @@
       "id": "9nAGeLXeFjg",
       "title": "Claude Code: testei Superpowers e as Skills do Matt Pococ",
       "published": "2026-11-25"
-    },
-    {
-      "id": "us0iGqBeSFo",
-      "title": "Claude Code: vale a pena chamar um segundo agente?",
-      "published": "2026-11-23"
     }
   ]
 }
