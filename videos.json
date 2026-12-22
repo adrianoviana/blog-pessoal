@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "o3tjE9FL98E",
+      "title": "Claude Code no esforço máximo: vale o limite que gasta?",
+      "published": "2026-12-22"
+    },
+    {
       "id": "4j2RbEVzLXo",
       "title": "Claude Code worktrees: 3 tarefas ao mesmo tempo",
       "published": "2026-12-21"
@@ -55,11 +60,6 @@
       "id": "FalrS8Q-cD4",
       "title": "Gemini Notebook: crie um simulador com seus PDFs",
       "published": "2026-12-02"
-    },
-    {
-      "id": "AIjOKrjVQe4",
-      "title": "App feito com IA é seguro? Tentei invadir 6 deles",
-      "published": "2026-11-30"
     }
   ]
 }
