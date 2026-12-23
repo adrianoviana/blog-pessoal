@@ -2,33 +2,13 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "izQaO150A-A",
+      "title": "Prompt injection: como um site desvia o agente de IA",
+      "published": "2026-12-23"
+    },
+    {
       "id": "o3tjE9FL98E",
       "title": "Claude Code no esforço máximo: vale o limite que gasta?",
-      "published": "2026-12-22"
-    },
-    {
-      "id": "q6fiJqcSwKw",
-      "title": "Como criar uma Skill no Claude (passo a passo, sem código)",
-      "published": "2026-12-22"
-    },
-    {
-      "id": "hcgKcTUW_UI",
-      "title": "Antigravity: como usar do zero (passo a passo, grátis)",
-      "published": "2026-12-22"
-    },
-    {
-      "id": "-Aqx3pvfsd8",
-      "title": "Claude Code para iniciantes: do zero ao primeiro app (2027)",
-      "published": "2026-12-22"
-    },
-    {
-      "id": "q0ZO6CaiUMo",
-      "title": "Claude Code dicas: as 3 famosas valem a pena?",
-      "published": "2026-12-22"
-    },
-    {
-      "id": "PzCCrsMySaw",
-      "title": "IA em 2026: o que 21 testes me ensinaram pra 2027",
       "published": "2026-12-22"
     },
     {
@@ -52,14 +32,24 @@
       "published": "2026-12-17"
     },
     {
-      "id": "y8hIIIl6fKQ",
-      "title": "Criar app no Claude: é app de verdade?",
-      "published": "2026-12-17"
+      "id": "dko6MBJ_vl4",
+      "title": "GPT-6.3 Astra no modo persistente: vale a cota que gasta?",
+      "published": "2026-12-16"
     },
     {
-      "id": "w2a73ILFsM8",
-      "title": "Meta Muse AI de graça: o que ele faz e o que ele vê",
-      "published": "2026-12-17"
+      "id": "DTvE4oZkcyM",
+      "title": "Claude Code agents: como juntar o trabalho de dois agentes",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "Ml0948nmwgs",
+      "title": "OpenCode vs Claude Code: o que muda ao usar de graça",
+      "published": "2026-12-11"
+    },
+    {
+      "id": "8toORD74xM8",
+      "title": "Gemini 4 Neon vs Opus 5.5: testei os dois codando o mesmo app",
+      "published": "2026-12-09"
     }
   ]
 }
