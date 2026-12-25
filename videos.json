@@ -2,6 +2,11 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "XBgs7d86uCY",
+      "title": "Opus 5.6 vs Opus 5.5: a mesma planta virou 3D nos dois",
+      "published": "2026-12-25"
+    },
+    {
       "id": "w2a73ILFsM8",
       "title": "Meta Muse AI de graça: o que ele faz e o que ele vê",
       "published": "2026-12-24"
@@ -30,16 +35,6 @@
       "id": "B_dpQwUiwK0",
       "title": "Claude Projects threads: vale trocar a conversa única?",
       "published": "2026-12-18"
-    },
-    {
-      "id": "t6B6LmfyDM4",
-      "title": "Skills no Gemini: elas substituem os Gems?",
-      "published": "2026-12-17"
-    },
-    {
-      "id": "dko6MBJ_vl4",
-      "title": "GPT-6.3 Astra no modo persistente: vale a cota que gasta?",
-      "published": "2026-12-16"
     }
   ]
 }
