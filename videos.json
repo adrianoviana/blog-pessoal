@@ -2,9 +2,39 @@
   "channelId": "UCPl-Y1ypgzViQQDxeI26fMQ",
   "videos": [
     {
+      "id": "f2_J1fPaH8I",
+      "title": "Gemini grátis: 6 recursos que quase ninguém abre",
+      "published": null
+    },
+    {
+      "id": "SU242d-7rVM",
+      "title": "O que dá para fazer com Claude Code: 7 usos sem programar",
+      "published": null
+    },
+    {
       "id": "PzCCrsMySaw",
-      "title": "IA em 2026: o que 21 testes me ensinaram pra 2027",
+      "title": "Melhor IA em 2026? O mais caro quase nunca ganhou",
       "published": "2026-12-30"
+    },
+    {
+      "id": "ZGNpiWSlOgY",
+      "title": "Claude Code dicas do próprio criador: testei 3 em 10 páginas",
+      "published": null
+    },
+    {
+      "id": "R-Qhoyup9AM",
+      "title": "Codex: como usar do zero (passo a passo, com o ChatGPT Plus)",
+      "published": null
+    },
+    {
+      "id": "fcy7Ko10F_Q",
+      "title": "Como criar um jogo com IA no Claude Code (sem programar)",
+      "published": null
+    },
+    {
+      "id": "DyblLQxcS0U",
+      "title": "Gemini vs Muse: qual agente grátis faz a tarefa sozinho?",
+      "published": null
     },
     {
       "id": "y8hIIIl6fKQ",
@@ -13,7 +43,7 @@
     },
     {
       "id": "kZzvtg5h-ls",
-      "title": "Claude Code: economizar tokens com o Code Mode",
+      "title": "Code Mode no Claude Code: 42% menos tokens num bug",
       "published": "2026-12-28"
     },
     {
@@ -30,11 +60,6 @@
       "id": "XBgs7d86uCY",
       "title": "Opus 5.6 vs Opus 5.5: a mesma planta virou 3D nos dois",
       "published": "2026-12-25"
-    },
-    {
-      "id": "w2a73ILFsM8",
-      "title": "Meta Muse AI de graça: o que ele faz e o que ele vê",
-      "published": "2026-12-24"
     }
   ]
 }
